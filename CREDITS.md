@@ -9,6 +9,14 @@
   PMC10026561. Licensed **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/).
   Reproduced and cropped under that licence, with attribution.
 
+- `bai_fig1.png`
+  Figure 1 from Bai L, et al. "Refactored intracellular domains enhance CAR expression
+  and function." *bioRxiv* 2026; doi 10.64898/2026.10.28.762481. Licensed
+  **CC BY-NC-ND 4.0** (https://creativecommons.org/licenses/by-nc-nd/4.0/).
+  NOTE: this copy is cropped to the figure art (caption and bioRxiv watermark removed),
+  which is a derivative the ND term does not grant. Kept for internal presentation use
+  with attribution; replace with the uncropped page render if this is redistributed.
+
 ## Original figures
 
 Everything else in this repository was drawn or computed for this project.
