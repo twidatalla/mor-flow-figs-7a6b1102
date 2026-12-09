@@ -37,6 +37,18 @@
   (https://creativecommons.org/licenses/by-nc-nd/4.0/). Reproduced whole and unmodified,
   as the ND term requires - do not crop this one.
 
+- `cart_graft_real.png`
+  Figure 2 panel A from Lysandrou M, Freile JA, Samplonius DF, Bremer E. "Identification
+  of lead CD24 scFvs for integration into CAR T-cell therapy." *Front Immunol* 2026;17.
+  doi:10.3389/fimmu.2026.1989845. PMCID PMC13820363. Licensed **CC BY 4.0**, which permits
+  the panel crop with attribution.
+
+- `cart_function_real.png`
+  Figure 2 panels a and b from Chow A, Chu H, Li R, et al. "Sequence and structural
+  determinants of efficacious de novo chimaeric antigen receptors." *Nat Biomed Eng* 2026.
+  doi:10.1038/s41551-026-01790-9. PMCID PMC13654480. Licensed **CC BY 4.0**, which permits
+  the panel crop with attribution.
+
 ## Original figures
 
 Everything else in this repository was drawn or computed for this project.
