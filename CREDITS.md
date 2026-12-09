@@ -17,6 +17,19 @@
   which is a derivative the ND term does not grant. Kept for internal presentation use
   with attribution; replace with the uncropped page render if this is redistributed.
 
+- `mb1_bispecific_real.png`
+  Wikimedia Commons, "Catumaxomab mechanism.svg" by Anypodetos (2009), own work based on
+  "Antibody.svg". **Public domain** (`{{PD-self}}`). Flattened onto white; otherwise
+  unmodified. Note: catumaxomab is trifunctional, so the cartoon also shows Fc-receptor
+  engagement, and the two targets are EpCAM and CD3 rather than EGFR and HER2.
+
+- `cart_modules_real.png`
+  A crop (left labels plus the first four CD19 constructs) of Figure 1 from Bernard G,
+  Evgin L. "Non-signaling but all important: how the linker, hinge, and transmembrane
+  domains in the CAR hold it all together." *Front Immunol* 2025;16:1664403.
+  doi:10.3389/fimmu.2025.1664403. PMCID PMC12598016. Licensed **CC BY**, which permits
+  the crop with attribution.
+
 ## Original figures
 
 Everything else in this repository was drawn or computed for this project.
