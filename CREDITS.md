@@ -30,6 +30,13 @@
   doi:10.3389/fimmu.2025.1664403. PMCID PMC12598016. Licensed **CC BY**, which permits
   the crop with attribution.
 
+- `mb2_pairing_real.png`
+  Scheme I from Yin Y, Han L, Zhang J, et al. "A systematic approach for analysis and
+  characterization of mispairing in bispecific antibodies with asymmetric architecture."
+  *mAbs* 2018;10(8):1156-1166. PMCID PMC6284573. Licensed **CC BY-NC-ND 4.0**
+  (https://creativecommons.org/licenses/by-nc-nd/4.0/). Reproduced whole and unmodified,
+  as the ND term requires - do not crop this one.
+
 ## Original figures
 
 Everything else in this repository was drawn or computed for this project.
